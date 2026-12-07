@@ -4,9 +4,9 @@
 - 2026-11-18 · quanto costa un trasloco a Milano · quanto-costa-un-trasloco-a-milano
 - 2026-11-23 · sgombero cantina o appartamento · sgombero-cantina-o-appartamento
 - 2026-11-30 · checklist trasloco · checklist-trasloco-cosa-fare-nelle-4-settimane-prima
+- 2026-12-07 · deposito mobili in Lombardia · deposito-mobili-in-lombardia-quando-serve-e-come-scegliere
 
 ## Da fare (in ordine di priorità)
-2. deposito mobili in Lombardia: quando serve e come scegliere
 3. trasloco ufficio: come organizzarlo senza fermare l'attività
 4. permesso occupazione suolo pubblico per il trasloco: serve e come si chiede
 5. come imballare piatti, vetri e quadri per il trasloco
@@ -25,3 +25,6 @@
 19. voltura e cambio utenze dopo il trasloco: tempi e passaggi
 20. cosa non portare nel trasloco: oggetti vietati e delicati
 21. trasloco in affitto: caparra, riconsegna e pulizie
+22. trasloco e cambio casa con bambini o animali: come organizzarsi
+23. come scegliere una ditta di traslochi in Lombardia: cosa chiedere
+24. trasloco a Bergamo e Brescia: cosa sapere
